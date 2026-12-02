@@ -6,7 +6,7 @@ from model.usage_session import UsageSession
 
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-DATA_FILE = BASE_DIR / "data" / "sample_usage.json"
+DATA_FILE = BASE_DIR / "sample_usage.json"
 
 
 def load_data():
