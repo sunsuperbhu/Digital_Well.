@@ -1,0 +1,52 @@
+{
+    "date": "2026-12-02",
+    "daily_limit_minutes": 300,
+
+    "apps": [
+        {
+            "app_name": "Instagram",
+            "category": "Social Media",
+            "usage_minutes": 120,
+            "pickups": 35
+        },
+        {
+            "app_name": "YouTube",
+            "category": "Entertainment",
+            "usage_minutes": 105,
+            "pickups": 20
+        },
+        {
+            "app_name": "WhatsApp",
+            "category": "Communication",
+            "usage_minutes": 60,
+            "pickups": 25
+        },
+        {
+            "app_name": "Chrome",
+            "category": "Productivity",
+            "usage_minutes": 45,
+            "pickups": 10
+        }
+    ],
+
+    "sessions": [
+        {
+            "app_name": "Instagram",
+            "start_time": "2026-12-02T09:00:00",
+            "end_time": "2026-12-02T09:30:00",
+            "duration_minutes": 30
+        },
+        {
+            "app_name": "YouTube",
+            "start_time": "2026-12-02T14:00:00",
+            "end_time": "2026-12-02T15:00:00",
+            "duration_minutes": 60
+        },
+        {
+            "app_name": "Instagram",
+            "start_time": "2026-12-02T21:00:00",
+            "end_time": "2026-12-02T22:30:00",
+            "duration_minutes": 90
+        }
+    ]
+}
